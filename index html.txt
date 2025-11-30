@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Nike Hakkında</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #111;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #111;
+        }
+
+        .content {
+            line-height: 1.8;
+            font-size: 18px;
+            color: #333;
+        }
+
+        .product-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .product {
+            background-color: white;
+            border: 1px solid #ddd;
+            padding: 20px;
+            width: 30%;
+            box-sizing: border-box;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .product:hover {
+            transform: scale(1.05);
+        }
+
+        .product img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        .footer-links {
+            margin-top: 10px;
+        }
+
+        .footer-links a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Nike Hakkında</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- Giriş Bölümü -->
+        <section class="section">
+            <h2>Marka Tarihçesi</h2>
+            <p class="content">
+                Nike, 1964 yılında Bill Bowerman ve Phil Knight tarafından Oregon Üniversitesi'nde kuruldu. Başlangıçta Blue Ribbon Sports adıyla faaliyet gösteren marka, 1971 yılında Nike ismini alarak tanınan bir spor giyim ve ayakkabı markasına dönüştü. Nike, "Just Do It" sloganı ile dünyaca ünlü hale geldi ve bugün spor endüstrisinde lider markalardan biridir.
+            </p>
+        </section>
+
+        <!-- Vizyon Bölümü -->
+        <section class="section">
+            <h2>Vizyon ve Misyon</h2>
+            <p class="content">
+                Nike'ın vizyonu, insanların daha iyi performans sergileyebilmesi için onlara ilham vermek ve yenilikçi ürünler sunmaktır. Marka, sürdürülebilirlik ve sosyal sorumluluk projeleriyle de çevre ve toplumsal sorunlara çözüm üretmeye çalışmaktadır. Nike, sporcuların hayatını kolaylaştıran ürünler geliştirirken aynı zamanda toplumlara faydalı olmayı hedeflemektedir.
+            </p>
+        </section>
+
+        <!-- Ürünler Bölümü -->
+        <section class="section">
+            <h2>Öne Çıkan Ürünler</h2>
+            <div class="product-list">
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Nike+Air+Max" alt="Nike Air Max">
+                    <h3>Nike Air Max</h3>
+                    <p>Konfor ve şıklığı birleştiren bu ayakkabılar, koşucular için ideal bir tercihtir.</p>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Nike+Pro+Leggings" alt="Nike Pro Leggings">
+                    <h3>Nike Pro Leggings</h3>
+                    <p>Spor yaparken rahatlık sağlayan, vücudu saran tasarımıyla mükemmel bir spor giyim ürünüdür.</p>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/300x200?text=Nike+Training+T-Shirt" alt="Nike Training T-Shirt">
+                    <h3>Nike Training T-Shirt</h3>
+                    <p>Her türlü egzersiz için ideal olan, nefes alabilen ve esnek yapısıyla bilinen Nike Training T-shirt.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Nike. Tüm hakları saklıdır.</p>
+        <div class="footer-links">
+            <a href="#">Hakkımızda</a>
+            <a href="#">İletişim</a>
+            <a href="#">Gizlilik Politikası</a>
+        </div>
+    </footer>
+
+</body>
+</html>
